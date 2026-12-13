@@ -2,7 +2,7 @@
 # -*- coding: utf-8 -*-
 """ Make a base64 encoded version of bimbos.txt, or show it.
 
-Author: Henrique Moreira, h@serrasqueiro.com
+Author: Henrique Moreira, henrique@declaratived.com
 """
 
 # pylint: disable=missing-function-docstring
